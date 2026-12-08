@@ -1,0 +1,24 @@
+{
+  "name": "abyssal-jellyfish",
+  "version": "1.0.0",
+  "description": "Procedural cinematic bioluminescent jellyfish (Three.js + WebGL2 + GLSL)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "private": true,
+  "type": "module"
+}

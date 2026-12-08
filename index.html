@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abyssal Jellyfish</title>
+    <meta name="claude:search" content="A full-screen, procedurally generated 3D jellyfish made of glowing particles, drifting and pulsing in a dark deep-sea void. An autonomous cinematic camera tracks it; a hidden control panel (press H) changes seed, quality, colour, speed, bloom and camera. Bioluminescent generative art in the style of deep-sea research footage, built with Three.js and custom shaders." />
+    <style>
+      html, body { margin: 0; height: 100%; background: #000105; overflow: hidden; }
+      body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: #cfefff; }
+      #stage { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #000105; }
+      #stage canvas { display: block; width: 100%; height: 100%; outline: none; }
+    </style>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
